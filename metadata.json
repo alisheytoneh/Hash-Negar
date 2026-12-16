@@ -1,0 +1,6 @@
+{
+  "name": "هش‌نگار",
+  "description": "ابزار آفلاین تبدیل متون و جملات فارسی به هش‌های رمزنگاری و کلیدهای استاندارد (SHA-256، Keccak-256، PBKDF2 و ECDSA P-256)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
